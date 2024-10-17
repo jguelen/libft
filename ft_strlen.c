@@ -6,18 +6,18 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/15 17:07:40 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/15 17:10:53 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/17 09:50:55 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <string.h>
 
-size_t ft_strlen(const char *s)
+size_t	ft_strlen(const char *s)
 {
 	size_t	len;
-	
+
 	len = 0;
-	while (*s)
+	while (s[len])
 		len++;
 	return (len);
 }
