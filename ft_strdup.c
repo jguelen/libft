@@ -6,8 +6,39 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 12:34:03 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/17 12:37:23 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/18 15:30:38 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <string.h>
+#include <stdlib.h>
+#include <stdio.h>
+#include <errno.h>
 
+char	*strdup(const char *s)
+{
+	char	*copy;
+	size_t	len;
+
+	copy = NULL;
+	len = 0;
+	while (s[len])
+		len ++;
+	copy = (char *) malloc((len + 1) * sizeof(char));
+	if (copy == NULL)
+		return (errno = ENOMEM, NULL);
+	len = 0;
+	while (s[len])
+	{
+		copy[len] = s[len];
+		len++;
+	}
+	copy[len] = '\0';
+	return (copy);
+}
+/*
+int	main(void)
+{
+	printf("%s\n", strdup("No problem Sir."));
+	return (0);
+}*/
