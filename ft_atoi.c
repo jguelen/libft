@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 12:34:03 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/17 17:40:16 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/18 11:41:23 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ static int	ft_isdigit(int c)
 static int	ft_isspace(char c)
 {
 	return ((c == ' ' || c == '\f' || c == '\n'
-		|| c == '\r' || c == '\t' || c == '\v'));
+			|| c == '\r' || c == '\t' || c == '\v'));
 }
 
 int	ft_atoi(const char *nptr)
@@ -30,7 +30,7 @@ int	ft_atoi(const char *nptr)
 
 	sign = 1;
 	calc = 0;
-	while (*nptr && isspace(*nptr))
+	while (*nptr && ft_isspace(*nptr))
 		nptr++;
 	if (*nptr == '+' || *nptr == '-')
 	{
@@ -44,9 +44,24 @@ int	ft_atoi(const char *nptr)
 	}
 	return (sign * calc);
 }
-
+/*
+#include <stdio.h>
 int	main()
 {
-	
+	printf("%d\n", atoi("-2147483648"));
+	printf("%d\n", ft_atoi("-2147483648"));
+	printf("%d\n", atoi("-2147483649"));
+	printf("%d\n", ft_atoi("-2147483649"));
+	printf("%d\n", atoi("+2147483647"));
+	printf("%d\n", ft_atoi("+2147483647"));
+	printf("%d\n", atoi("2147483648"));
+	printf("%d\n", ft_atoi("2147483648"));
+	printf("%d\n", atoi("2147483649"));
+	printf("%d\n", ft_atoi("2147483649"));
+	printf("%d\n", atoi("0"));
+	printf("%d\n", ft_atoi("0"));
+	printf("%d\n", atoi("++2147483649"));
+	printf("%d\n", ft_atoi("++2147483649"));
 	return (0);
 }
+*/

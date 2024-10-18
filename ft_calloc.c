@@ -6,8 +6,35 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 12:34:03 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/17 12:37:23 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/18 14:45:20 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <stdlib.h>
+#include <stdio.h>
+#include <limits.h>
+#include "libft.h"
 
+void	*ft_calloc(size_t nmemb, size_t size)
+{
+	char	*ptr;
+	size_t	i;
+	size_t	block;
+
+	if (SIZE_T_MAX / nmemb < size)
+		return (NULL);
+	i = 0;
+	block = nmemb * size;
+	ptr = (char *)malloc(block * sizeof(char));
+	if (block  == 0 || ptr == NULL)
+		return (ptr);
+	while (i < block)
+		ptr[i++] = 0;
+	return (ptr);
+}
+
+int	main()
+{
+	printf("%p\n", ft_calloc(1, SIZE_T_MAX));
+	return (0);
+}
