@@ -6,8 +6,19 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 16:29:21 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/18 16:29:38 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/20 17:17:43 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 
+void ft_putnbr_fd(int n, int fd)
+{
+	int	calc;
+	int	i;
+
+	i = 0;
+	if (n == 0)
+		ft_putchar_fd('0', fd);
+	
+}

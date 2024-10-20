@@ -6,12 +6,13 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 16:06:09 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/18 12:12:58 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/20 17:06:19 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
+# include <unistd.h>
 # include <ctype.h>
 # include <string.h>
 # include <strings.h>

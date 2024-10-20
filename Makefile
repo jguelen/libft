@@ -19,3 +19,7 @@ fclean:	clean
 	rm -f $(NAME)
 
 re:	fclean	all
+
+bonus: 
+
+.PHONY: all clean fclean re bonus
