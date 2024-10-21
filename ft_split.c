@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 16:29:21 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/20 13:03:06 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/21 10:19:06 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,7 +51,7 @@ static size_t	ft_firstwordlen(const char *s, char c)
 	return (len);
 }
 
-/*Frees the first i cells of split array*/
+/*Frees the first i cells of split array then the array itself*/
 static void	ft_freesplit(char **split_array, size_t i)
 {
 	size_t	j;
@@ -59,6 +59,7 @@ static void	ft_freesplit(char **split_array, size_t i)
 	j = 0;
 	while (j < i)
 		free(split_array[j]);
+	free(split_array);
 }
 
 static	char	*ft_strdupandmove(char **s, char c)
