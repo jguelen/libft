@@ -6,21 +6,21 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/16 10:22:18 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/22 13:58:23 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 16:08:59 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <string.h>
 
-/*Regarder cas ou n est plus grand que la donnée stockée en src*/
+/*Presumes dest and src not to be NULL*/
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	size_t	i;
 
 	i = 0;
-	if (dest == src)
+	if (dest == src || n == 0)
 		return (dest);
-	if (dest < src && (dest + n) >= src)
+	if (dest < src)
 	{
 		while (i < n)
 		{
@@ -36,6 +36,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 			((char *) dest)[i] = ((char *) src)[i];
 			i--;
 		}
+		((char *) dest)[i] = ((char *) src)[i];
 	}
 	return (dest);
 }
