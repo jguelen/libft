@@ -6,21 +6,12 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/16 10:22:18 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/17 11:55:05 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 13:45:28 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <string.h>
-
-static size_t	ft_strlen(const char *s)
-{
-	size_t	len;
-
-	len = 0;
-	while (s[len])
-		len++;
-	return (len);
-}
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
@@ -29,7 +20,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	size_t	slen;
 
 	dlen = ft_strlen(dst);
-	slen = ft_srlen(src);
+	slen = ft_strlen(src);
 	if (dlen >= size)
 		return (dlen + slen);
 	i = dlen;

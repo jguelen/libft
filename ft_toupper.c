@@ -6,13 +6,13 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/16 10:22:18 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/17 12:01:10 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 14:14:55 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <ctype.h>
 
-int	toupper(int c)
+int	ft_toupper(int c)
 {
 	if (c >= 'a' && c <= 'z')
 		c += 'A' - 'a';

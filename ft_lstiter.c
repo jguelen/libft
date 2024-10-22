@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/21 15:08:39 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/21 15:17:59 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 14:09:33 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ void	ft_lstiter(t_list *lst, void (*f)(void *))
 		return ;
 	while (lst)
 	{
-		lst->content = f(lst->content);
+		f(lst->content);
 		lst = lst->next;
 	}
 }

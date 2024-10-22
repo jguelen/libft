@@ -6,16 +6,12 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 12:34:03 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/18 11:41:23 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 13:39:57 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
-
-static int	ft_isdigit(int c)
-{
-	return ((unsigned char) c >= '0' && (unsigned char) c <= '9');
-}
+#include "libft.h"
 
 static int	ft_isspace(char c)
 {

@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 16:29:21 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/20 16:03:29 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 11:58:04 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,9 +32,11 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	return (new);
 }
 /*
-char	ft_rot(unsigned int i, char c)
+char	ft_rot13(unsigned int i, char c)
 {
-	return (((i - i + 1 + c - 32) % 127) + 32);
+	if (ft_isprint(c))
+		return (((i - i + 13 + c - 32) % (127 - 32) + 32));
+	return (c);
 }
 
 int	main(void)

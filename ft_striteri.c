@@ -6,11 +6,11 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 16:29:21 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/20 16:47:19 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 14:02:26 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "Libft.h"
+#include "libft.h"
 
 /*Presumes s != NULL*/
 void	ft_striteri(char *s, void (*f)(unsigned int, char*))

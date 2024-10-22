@@ -6,11 +6,11 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/15 13:38:17 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/15 16:50:28 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 13:54:55 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_isascii(int c)
 {
-	return ((unsigned char) c >= 0 && (unsigned char) c <= 127);
+	return (c >= 0 && c <= 127);
 }

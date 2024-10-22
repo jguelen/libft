@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 16:07:41 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/18 16:24:54 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 11:47:38 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,17 +14,6 @@
 #include <stdio.h>
 #include "libft.h"
 
-/*
-static size_t	ft_strlen(const char *s)
-{
-	size_t	len;
-
-	len = 0;
-	while (s[len])
-		len++;
-	return (len);
-}
-*/
 char	*ft_strjoin(char const *s1, char const *s2)
 {
 	char	*join;
@@ -51,9 +40,3 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	join[i + j] = '\0';
 	return (join);
 }
-/*
-int	main(void)
-{
-	printf("%s\n", ft_strjoin("Hello", " World!"));
-	return (0);
-}*/

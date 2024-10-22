@@ -6,12 +6,13 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/15 17:07:40 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/17 09:50:55 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 13:49:10 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <string.h>
+#include "libft.h"
 
+/*Presumes s not to be NULL*/
 size_t	ft_strlen(const char *s)
 {
 	size_t	len;

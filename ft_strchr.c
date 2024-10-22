@@ -6,21 +6,22 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 12:34:03 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/17 12:48:41 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 14:16:33 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <string.h>
 
-char	*strchr(const char *s, int c)
+/*Presumes s not to be NULL*/
+char	*ft_strchr(const char *s, int c)
 {
 	while (*s)
 	{
 		if (*s == (char) c)
-			return (s);
+			return ((char *)s);
 		s++;
 	}
 	if ((char) c == *s)
-		return (s);
+		return ((char *)s);
 	return (NULL);
 }

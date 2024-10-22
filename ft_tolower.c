@@ -6,13 +6,13 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 12:04:22 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/17 12:31:11 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 14:15:35 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <ctype.h>
 
-int	tolower(int c)
+int	ft_tolower(int c)
 {
 	if (c >= 'A' && c <= 'Z')
 		c += 'a' - 'A';

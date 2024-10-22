@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/21 15:23:04 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/21 17:22:23 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 14:10:58 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	{
 		buf->next = ft_lstnew(f(lst->next->content));
 		if (buf->next == NULL)
-			return (ft_lstclear(new, del), NULL);
+			return (ft_lstclear(&new, del), NULL);
 		buf = buf->next;
 		lst = lst->next;
 	}

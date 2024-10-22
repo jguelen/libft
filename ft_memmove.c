@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/16 10:22:18 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/17 14:52:10 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 13:58:23 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,13 +22,20 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 		return (dest);
 	if (dest < src && (dest + n) >= src)
 	{
-		while (i++ < n)
+		while (i < n)
+		{
 			((char *) dest)[i] = ((char *) src)[i];
+			i++;
+		}
 	}
 	else
 	{
 		i = n - 1;
-		while (i-- >= 0)
+		while (i != 0)
+		{
 			((char *) dest)[i] = ((char *) src)[i];
+			i--;
+		}
 	}
+	return (dest);
 }
