@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/16 10:22:18 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/22 13:47:37 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 15:08:30 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,6 +28,6 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 			i++;
 		}
 	}
-	dst[size - 1] = '\0';
+	dst[i] = '\0';
 	return (ft_strlen(src));
 }

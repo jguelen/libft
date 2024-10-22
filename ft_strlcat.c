@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/16 10:22:18 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/22 13:45:28 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 15:18:28 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	dlen = ft_strlen(dst);
 	slen = ft_strlen(src);
 	if (dlen >= size)
-		return (dlen + slen);
+		return (size + slen);
 	i = dlen;
 	while (src[i - dlen] && i < size - 1)
 	{
