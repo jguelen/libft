@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 16:29:21 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/21 10:19:06 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/22 16:44:25 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,7 +58,7 @@ static void	ft_freesplit(char **split_array, size_t i)
 
 	j = 0;
 	while (j < i)
-		free(split_array[j]);
+		free(split_array[j++]);
 	free(split_array);
 }
 
@@ -107,18 +107,3 @@ char	**ft_split(char const *s, char c)
 	split_array[i] = NULL;
 	return (split_array);
 }
-/*
-#include <stdio.h>
-
-int	main(void)
-{
-	char	**split;
-
-	split = ft_split("   test1 2   trois    4   ", ' ');
-	while (*split)
-	{
-		printf("%s\n", *split);
-		(split)++;
-	}
-	return (0);
-}*/
