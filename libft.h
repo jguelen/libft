@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 16:06:09 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/21 14:38:34 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/23 15:10:45 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
 # include <string.h>
 # include <strings.h>
 # include <stdlib.h>
-# define SIZE_T_MAX ~(size_t)0
+# define SIZE_T_MAX 0xFFFFFFFFFFFFFFFF
 
 typedef struct s_list
 {

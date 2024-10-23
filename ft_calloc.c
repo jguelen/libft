@@ -6,13 +6,13 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 12:34:03 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/22 11:43:51 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/23 15:11:40 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
+#include <stdint.h>
 #include <stdio.h>
-#include <limits.h>
 #include "libft.h"
 
 void	*ft_calloc(size_t nmemb, size_t size)
@@ -32,3 +32,9 @@ void	*ft_calloc(size_t nmemb, size_t size)
 		ptr[i++] = 0;
 	return (ptr);
 }
+/*
+int	main(void)
+{
+	printf("%lu", SIZE_T_MAX);
+	return (0);
+}*/

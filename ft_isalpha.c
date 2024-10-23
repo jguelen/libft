@@ -6,14 +6,12 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/15 09:41:00 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/23 10:02:51 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/23 15:24:06 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_isalpha(int c)
 {
-	if (((unsigned char) c <= 'z' && (unsigned char) c >= 'a')
-		|| ((unsigned char) c <= 'Z' && (unsigned char) c >= 'A'))
-		return (1);
-	return (0);
+	return (((unsigned char) c <= 'z' && (unsigned char) c >= 'a')
+		|| ((unsigned char) c <= 'Z' && (unsigned char) c >= 'A'));
 }
