@@ -6,11 +6,11 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/15 16:52:39 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/15 17:01:42 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/23 15:58:31 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_isprint(int c)
 {
-	return ((unsigned char) c >= 32 && (unsigned char) c <= 126);
+	return (c >= 32 && c <= 126);
 }

@@ -6,11 +6,11 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/15 13:11:36 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/15 13:33:39 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/23 15:57:52 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_isdigit(int c)
 {
-	return ((unsigned char) c >= '0' && (unsigned char) c <= '9');
+	return (c >= '0' && c <= '9');
 }
