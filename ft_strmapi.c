@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 16:29:21 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/22 11:58:04 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/23 10:06:54 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,8 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 
 	len = ft_strlen(s);
 	new = (char *)malloc((len + 1) * sizeof(char));
+	if (new == NULL)
+		return (NULL);
 	i = 0;
 	while (i < len)
 	{

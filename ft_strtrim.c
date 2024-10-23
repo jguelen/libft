@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 16:29:21 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/20 12:50:07 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/23 13:15:24 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +40,7 @@ static char	*til_trim(const char *s1, const char *set)
 	return (valid_end);
 }
 
-/* '\0' is presupposed not to be in set
+/* '\0' is presupposed not to be taken into account in set
 	Check if NULL protection of s1 needed or wanted*/
 char	*ft_strtrim(char const *s1, char const *set)
 {

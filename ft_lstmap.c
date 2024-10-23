@@ -6,27 +6,34 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/21 15:23:04 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/22 14:10:58 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/23 12:21:45 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-/*Presumes lst not to be NULL*/
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*new;
 	t_list	*buf;
+	void	*tmpcontent;
 
-	new = ft_lstnew(f(lst->content));
-	if (new == NULL)
+	if (lst == NULL)
 		return (NULL);
+	tmpcontent = f(lst->content);
+	new = ft_lstnew(tmpcontent);
+	if (new == NULL)
+		return (del(tmpcontent), NULL);
 	buf = new;
 	while (lst->next)
 	{
-		buf->next = ft_lstnew(f(lst->next->content));
+		tmpcontent = f(lst->next->content);
+		buf->next = ft_lstnew(tmpcontent);
 		if (buf->next == NULL)
+		{
+			del(tmpcontent);
 			return (ft_lstclear(&new, del), NULL);
+		}
 		buf = buf->next;
 		lst = lst->next;
 	}

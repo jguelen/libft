@@ -6,37 +6,42 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 12:34:03 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/22 14:00:55 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/23 09:47:48 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <string.h>
 
-/*Returns 1 if big starts with the first len characters of little or little is 
-found in its entirety.*/
+/*little is presumed not to be NULL here. Returns 1 if big starts with little.*/
 static int	ft_strncheck(const char *big, const char *little, size_t len)
 {
 	size_t	i;
 
 	i = 0;
-	while (i < len && little[i])
+	while (little[i] && big[i] && i < len)
 	{
 		if (big[i] != little[i])
 			return (0);
+		i++;
 	}
-	return (1);
+	if (!little[i])
+		return (1);
+	return (0);
 }
 
+/*Removed NULL entry protection because it needs to crash apparently*/
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	size_t	i;
 
 	i = 0;
-	if (*little == '\0' || len == 0)
+	if (*little == '\0')
 		return ((char *)big);
-	while (big[i])
+	if (len == 0)
+		return (NULL);
+	while (big[i] && i < len)
 	{
-		if (ft_strncheck(big + i, little, len))
+		if (ft_strncheck((big + i), little, len - i))
 			return ((char *)big + i);
 		i++;
 	}
