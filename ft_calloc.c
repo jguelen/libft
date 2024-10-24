@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 12:34:03 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/23 15:11:40 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/24 13:53:26 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,14 +15,17 @@
 #include <stdio.h>
 #include "libft.h"
 
+/*
+	if (SIZE_T_MAX / nmemb < size)
+		return (NULL);
+	removed because it apparently causes issues to paco sometimes.
+*/
 void	*ft_calloc(size_t nmemb, size_t size)
 {
 	char	*ptr;
 	size_t	i;
 	size_t	block;
 
-	if (SIZE_T_MAX / nmemb < size)
-		return (NULL);
 	i = 0;
 	block = nmemb * size;
 	ptr = (char *)malloc(block * sizeof(char));

@@ -6,7 +6,7 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/16 10:22:18 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/22 15:18:28 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/24 14:00:34 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,3 +32,15 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	dst[i] = '\0';
 	return (dlen + slen);
 }
+/*
+#include <stdio.h>
+#include <bsd/string.h>
+
+int main (void)
+{
+	char buff1[123] = "abcd\0";
+	char buff2[123] = "abcd\0";
+	printf("\n~%zu~\n", strlcat(buff1, buff1+1, 5));
+	printf("\n~%zu~\n", ft_strlcat(buff2, buff2+1, 5));
+	return (0);
+}*/

@@ -1,4 +1,4 @@
-CC = gcc
+CC = cc
 AR = ar
 ARFLAGS = rcs
 CFLAGS = -Wall -Wextra -Werror
