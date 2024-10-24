@@ -21,8 +21,8 @@ all: $(NAME)
 $(NAME): $(OBJECTS)
 	$(AR) $(ARFLAGS) $@ $^
 
-%.o: %.c libft.h
-	$(CC) $(CFLAGS) $(HEADERDIR) -o $@ -c $<
+%.o: %.c
+	$(CC) $(CFLAGS) -o $@ -c $<
 
 clean:
 	rm -f $(OBJECTS) $(BONUSOBJ)
