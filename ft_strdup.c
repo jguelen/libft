@@ -6,14 +6,13 @@
 /*   By: jguelen <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 12:34:03 by jguelen           #+#    #+#             */
-/*   Updated: 2024/10/22 14:18:33 by jguelen          ###   ########.fr       */
+/*   Updated: 2024/10/24 17:07:33 by jguelen          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <string.h>
 #include <stdlib.h>
 #include <stdio.h>
-#include <errno.h>
 
 char	*ft_strdup(const char *s)
 {
@@ -26,7 +25,7 @@ char	*ft_strdup(const char *s)
 		len ++;
 	copy = (char *) malloc((len + 1) * sizeof(char));
 	if (copy == NULL)
-		return (errno = ENOMEM, NULL);
+		return (NULL);
 	len = 0;
 	while (s[len])
 	{
