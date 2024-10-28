@@ -15,7 +15,7 @@
 
 /*Returns the size of the string needed to represent n in base 10 as a string*/
 /* DOES NOT INCLUDE THE NULL BYTE*/
-size_t	ft_itolen(int n)
+static size_t	ft_itolen(int n)
 {
 	size_t	i;
 	int		calc;
